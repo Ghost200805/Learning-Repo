@@ -6,7 +6,7 @@ customer_name varchar(100),
 status varchar(50)
 );
 desc orders;
-set autocommit=0;
+set autocommit=0; -- To make commit manual , not automatic  
 BEGIN;
 insert into orders values(101,"RAM","Approved"),(102,"Shyam","Pending");
 select * from orders;
@@ -15,8 +15,8 @@ commit;
 
 insert into orders values(103,"Kanak","Approved"),(104,"Bob","Pending");
  
- commit;
- rollback;
+commit;
+rollback;
  
  
 insert into orders values(101,"RAM","Approved"),(102,"Shyam","Pending");

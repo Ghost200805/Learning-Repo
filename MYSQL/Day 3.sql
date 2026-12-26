@@ -5,7 +5,8 @@ empid int,
 firstname varchar(10),
 lastname varchar(10),
 empage int,
-empzone varchar(10));
+empzone varchar(10)
+);
 desc employees;
 
 insert into employees values(1,"Rita","Zade",20,"West");

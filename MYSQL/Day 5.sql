@@ -10,7 +10,7 @@ price int
 
 desc customer;
 
-alter table customer add primary key(custid);
+alter table customer add constraint abc primary key(custid);
 insert into customer values(1,"Om","Pune","Mobile",15000);
 insert into customer values(2,"Rucha","Nagpur","Laptop",40000);
 insert into customer values(3,"Raj","Mumbai","Mouse",300);
@@ -20,7 +20,7 @@ select * from customer;
 select custname,product from customer;
 
 create table clonetable as select * from customer;
-select * from clonetable;
+select * from clonetable; 
 drop table clonetable;
 
 select custname,city from customer;
